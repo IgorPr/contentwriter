@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+output/
+.idea/
+.pytest_cache/
+.DS_Store
+venv/
+result/
+screenshots/
+storage/
