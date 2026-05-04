@@ -5,7 +5,7 @@ from llm_utils import build_llm
 from models import ContentBrief
 from settings import settings
 from simple_tools import save_markdown
-from tracing import build_langfuse_handler
+from tracing import build_langfuse_handler, flush_langfuse
 from workflow import build_content_graph
 
 
@@ -93,6 +93,7 @@ def main() -> None:
     print("\nEDITOR VERDICT")
     print(feedback.model_dump())
     print(f"\nSaved to: {file_path}")
+    flush_langfuse()
 
 
 if __name__ == "__main__":

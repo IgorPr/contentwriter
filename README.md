@@ -110,9 +110,9 @@ Langfuse підтримується у спрощеному вигляді.
 
 Якщо задані ці env-змінні, callbacks підключаються автоматично:
 
-- `LANGFUSE_SECRET_KEY`
+- `LANGFUSE_BASE_URL`
 - `LANGFUSE_PUBLIC_KEY`
-- `LANGFUSE_HOST`
+- `LANGFUSE_SECRET_KEY`
 
 Кожен виклик агента можна побачити в Langfuse з metadata:
 
